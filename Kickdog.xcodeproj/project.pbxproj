@@ -1,0 +1,544 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0211FCAC3A533038E9DAA547 /* WikiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C26CB6B99009EEEAE70DF87 /* WikiView.swift */; };
+		0B6B746C087224504D0991BD /* PlannerLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B73DB3B0C52234F745A62499 /* PlannerLayout.swift */; };
+		1126FC8976B1F8573B6DB2A8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7F1042933140ABDB3296EC /* Models.swift */; };
+		19356D790B8CEAA673C941B3 /* CalendarDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0D64B47D86DC1041B472A86 /* CalendarDay.swift */; };
+		1CEFDE642D4BD3DC6AB64191 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E0546B86CC462A38DE5B93C /* KeychainStore.swift */; };
+		3E8FAB266746A5A7E52179A2 /* KickdogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0776F42A21859BA6937CEC44 /* KickdogApp.swift */; };
+		511E7FE063DDB6259CE3638C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F68BE080BD41FE31BD50F3 /* RootView.swift */; };
+		57E21CAD93D4C28A3B22190B /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95890F74F6D8A6069A12207 /* LibraryViews.swift */; };
+		5A22FFE8C4EB74610A55FA20 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9300D4D76AABC1BC27C5A845 /* APIClient.swift */; };
+		665E8815FFDE1EA76520456C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A97152BDE60BC410A6ACB321 /* Assets.xcassets */; };
+		7CB87C846AEBB4F29567B5B7 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01082E7ECAC5A98AB238310B /* GoalsView.swift */; };
+		8341E6EF34CA16BCD36D8BA2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC8865F38F15F5FB61DDD91 /* SettingsView.swift */; };
+		924321FD1EFA435950D0075A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96E987D3025CF327EBB7F3D /* Theme.swift */; };
+		ACF01AF6B8AEFB5369944689 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D208042204B073E9D7FB1270 /* SessionStore.swift */; };
+		BA9A4E30D95C1E0068582A49 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45A5E4B7F17F79254CBEE69D /* APIError.swift */; };
+		C1AA6E40DD107BBB275397DC /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C729A0E5F3ED7DEDA1BF59 /* Components.swift */; };
+		C620F97C7543C3136F7FF208 /* HabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70CFE491F847E8AC6360536 /* HabitsView.swift */; };
+		CDB197B9DE25FA959FAACCFB /* PlannerLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5183CC49577200254D0F9A0 /* PlannerLayoutTests.swift */; };
+		D9453B9D936AB32C9808FFE0 /* TodosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE32EDDEADB872B168AEC6C7 /* TodosView.swift */; };
+		DFE38E999924E7F4B6571691 /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B373B09A9D2AD246D5CD0E0C /* PlannerView.swift */; };
+		E358AA7C483DB7441D15D3C9 /* Metrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D675AF8C1CD02714B07E03F1 /* Metrics.swift */; };
+		E4DB7F127234780794CA9221 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECF89F0AAD41485876891694 /* HomeView.swift */; };
+		E77DBEECBD28A2F13CD79304 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675C43988E13E6FD6F44006F /* LoginView.swift */; };
+		EED94091DA63441C63EAC589 /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4989C50526058BC4B63EE7E9 /* NotesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		44E2C9D503307B07FB2808BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04A31D0E293DE0A01CBEC36B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BDC7D7335A989A5CC601E395;
+			remoteInfo = Kickdog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01082E7ECAC5A98AB238310B /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		0776F42A21859BA6937CEC44 /* KickdogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KickdogApp.swift; sourceTree = "<group>"; };
+		1E0546B86CC462A38DE5B93C /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		4416B252368BBD1C82649C8C /* KickdogTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KickdogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45A5E4B7F17F79254CBEE69D /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		46F68BE080BD41FE31BD50F3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4989C50526058BC4B63EE7E9 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		675C43988E13E6FD6F44006F /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		6C26CB6B99009EEEAE70DF87 /* WikiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiView.swift; sourceTree = "<group>"; };
+		6DC8865F38F15F5FB61DDD91 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6E7F1042933140ABDB3296EC /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		9300D4D76AABC1BC27C5A845 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		A97152BDE60BC410A6ACB321 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A9BAD1D82138FC560850A0F4 /* Kickdog.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kickdog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B373B09A9D2AD246D5CD0E0C /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
+		B73DB3B0C52234F745A62499 /* PlannerLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerLayout.swift; sourceTree = "<group>"; };
+		C5183CC49577200254D0F9A0 /* PlannerLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerLayoutTests.swift; sourceTree = "<group>"; };
+		C70CFE491F847E8AC6360536 /* HabitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsView.swift; sourceTree = "<group>"; };
+		D208042204B073E9D7FB1270 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		D675AF8C1CD02714B07E03F1 /* Metrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Metrics.swift; sourceTree = "<group>"; };
+		E6C729A0E5F3ED7DEDA1BF59 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		E96E987D3025CF327EBB7F3D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		ECF89F0AAD41485876891694 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F0D64B47D86DC1041B472A86 /* CalendarDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDay.swift; sourceTree = "<group>"; };
+		F95890F74F6D8A6069A12207 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
+		FE32EDDEADB872B168AEC6C7 /* TodosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodosView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		30C7CD3C770A2D681D65CA09 /* KickdogTests */ = {
+			isa = PBXGroup;
+			children = (
+				C5183CC49577200254D0F9A0 /* PlannerLayoutTests.swift */,
+			);
+			path = KickdogTests;
+			sourceTree = "<group>";
+		};
+		464508BE4C3070A987D5D68B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6E7F1042933140ABDB3296EC /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		489C10E5598D8053E1EB8167 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				9300D4D76AABC1BC27C5A845 /* APIClient.swift */,
+				45A5E4B7F17F79254CBEE69D /* APIError.swift */,
+				1E0546B86CC462A38DE5B93C /* KeychainStore.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		5071E725E0FE3EE31DC045D9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0776F42A21859BA6937CEC44 /* KickdogApp.swift */,
+				D208042204B073E9D7FB1270 /* SessionStore.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		61FDA5295336F23D930DCE99 = {
+			isa = PBXGroup;
+			children = (
+				9A6D803A6D0FAEC43CAF5E7C /* Kickdog */,
+				30C7CD3C770A2D681D65CA09 /* KickdogTests */,
+				ED2A9EC6D4D03905C984517D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		79CD44AA4C0606138900DA68 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				F0D64B47D86DC1041B472A86 /* CalendarDay.swift */,
+				D675AF8C1CD02714B07E03F1 /* Metrics.swift */,
+				B73DB3B0C52234F745A62499 /* PlannerLayout.swift */,
+				E96E987D3025CF327EBB7F3D /* Theme.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		9A6D803A6D0FAEC43CAF5E7C /* Kickdog */ = {
+			isa = PBXGroup;
+			children = (
+				A97152BDE60BC410A6ACB321 /* Assets.xcassets */,
+				489C10E5598D8053E1EB8167 /* API */,
+				5071E725E0FE3EE31DC045D9 /* App */,
+				464508BE4C3070A987D5D68B /* Models */,
+				D49EED886852777CD7474774 /* Screens */,
+				79CD44AA4C0606138900DA68 /* Support */,
+			);
+			path = Kickdog;
+			sourceTree = "<group>";
+		};
+		D49EED886852777CD7474774 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				E6C729A0E5F3ED7DEDA1BF59 /* Components.swift */,
+				01082E7ECAC5A98AB238310B /* GoalsView.swift */,
+				C70CFE491F847E8AC6360536 /* HabitsView.swift */,
+				ECF89F0AAD41485876891694 /* HomeView.swift */,
+				F95890F74F6D8A6069A12207 /* LibraryViews.swift */,
+				675C43988E13E6FD6F44006F /* LoginView.swift */,
+				4989C50526058BC4B63EE7E9 /* NotesView.swift */,
+				B373B09A9D2AD246D5CD0E0C /* PlannerView.swift */,
+				46F68BE080BD41FE31BD50F3 /* RootView.swift */,
+				6DC8865F38F15F5FB61DDD91 /* SettingsView.swift */,
+				FE32EDDEADB872B168AEC6C7 /* TodosView.swift */,
+				6C26CB6B99009EEEAE70DF87 /* WikiView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		ED2A9EC6D4D03905C984517D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A9BAD1D82138FC560850A0F4 /* Kickdog.app */,
+				4416B252368BBD1C82649C8C /* KickdogTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CAA257007D7C8AA2F884344 /* KickdogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C4680077ADB63765232FAD1 /* Build configuration list for PBXNativeTarget "KickdogTests" */;
+			buildPhases = (
+				D6FAD16092DA419076B398E0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0FE0B63C4F3066EEA1CC67CF /* PBXTargetDependency */,
+			);
+			name = KickdogTests;
+			packageProductDependencies = (
+			);
+			productName = KickdogTests;
+			productReference = 4416B252368BBD1C82649C8C /* KickdogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BDC7D7335A989A5CC601E395 /* Kickdog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 32D2D882264A4BA3BFB7EDAD /* Build configuration list for PBXNativeTarget "Kickdog" */;
+			buildPhases = (
+				DDC0A3D7CF2AEC9470AD3710 /* Sources */,
+				644CECD7145A0E0AECE986DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kickdog;
+			packageProductDependencies = (
+			);
+			productName = Kickdog;
+			productReference = A9BAD1D82138FC560850A0F4 /* Kickdog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04A31D0E293DE0A01CBEC36B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 19A6444AEFFF432B631CEE31 /* Build configuration list for PBXProject "Kickdog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 61FDA5295336F23D930DCE99;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ED2A9EC6D4D03905C984517D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BDC7D7335A989A5CC601E395 /* Kickdog */,
+				2CAA257007D7C8AA2F884344 /* KickdogTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		644CECD7145A0E0AECE986DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				665E8815FFDE1EA76520456C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D6FAD16092DA419076B398E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDB197B9DE25FA959FAACCFB /* PlannerLayoutTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDC0A3D7CF2AEC9470AD3710 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A22FFE8C4EB74610A55FA20 /* APIClient.swift in Sources */,
+				BA9A4E30D95C1E0068582A49 /* APIError.swift in Sources */,
+				19356D790B8CEAA673C941B3 /* CalendarDay.swift in Sources */,
+				C1AA6E40DD107BBB275397DC /* Components.swift in Sources */,
+				7CB87C846AEBB4F29567B5B7 /* GoalsView.swift in Sources */,
+				C620F97C7543C3136F7FF208 /* HabitsView.swift in Sources */,
+				E4DB7F127234780794CA9221 /* HomeView.swift in Sources */,
+				1CEFDE642D4BD3DC6AB64191 /* KeychainStore.swift in Sources */,
+				3E8FAB266746A5A7E52179A2 /* KickdogApp.swift in Sources */,
+				57E21CAD93D4C28A3B22190B /* LibraryViews.swift in Sources */,
+				E77DBEECBD28A2F13CD79304 /* LoginView.swift in Sources */,
+				E358AA7C483DB7441D15D3C9 /* Metrics.swift in Sources */,
+				1126FC8976B1F8573B6DB2A8 /* Models.swift in Sources */,
+				EED94091DA63441C63EAC589 /* NotesView.swift in Sources */,
+				0B6B746C087224504D0991BD /* PlannerLayout.swift in Sources */,
+				DFE38E999924E7F4B6571691 /* PlannerView.swift in Sources */,
+				511E7FE063DDB6259CE3638C /* RootView.swift in Sources */,
+				ACF01AF6B8AEFB5369944689 /* SessionStore.swift in Sources */,
+				8341E6EF34CA16BCD36D8BA2 /* SettingsView.swift in Sources */,
+				924321FD1EFA435950D0075A /* Theme.swift in Sources */,
+				D9453B9D936AB32C9808FFE0 /* TodosView.swift in Sources */,
+				0211FCAC3A533038E9DAA547 /* WikiView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0FE0B63C4F3066EEA1CC67CF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BDC7D7335A989A5CC601E395 /* Kickdog */;
+			targetProxy = 44E2C9D503307B07FB2808BC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		29E11E9F75BE84AE968D234D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.kickdog.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kickdog.app/Kickdog";
+			};
+			name = Release;
+		};
+		3E91D95439705B57020F9C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4280E452A25A0BB7FD5F6CBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5496B6B3844DF369A48DBF10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Kickdog/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kickdog;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kickdog.ios;
+				PRODUCT_NAME = Kickdog;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DE66771B0AADDB6A70C6AA91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Kickdog/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kickdog;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kickdog.ios;
+				PRODUCT_NAME = Kickdog;
+				SDKROOT = iphoneos;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5A5C8E11DB8C93CE44BCA0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.kickdog.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Kickdog.app/Kickdog";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		19A6444AEFFF432B631CEE31 /* Build configuration list for PBXProject "Kickdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E91D95439705B57020F9C1B /* Debug */,
+				4280E452A25A0BB7FD5F6CBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		32D2D882264A4BA3BFB7EDAD /* Build configuration list for PBXNativeTarget "Kickdog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5496B6B3844DF369A48DBF10 /* Debug */,
+				DE66771B0AADDB6A70C6AA91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C4680077ADB63765232FAD1 /* Build configuration list for PBXNativeTarget "KickdogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5A5C8E11DB8C93CE44BCA0A /* Debug */,
+				29E11E9F75BE84AE968D234D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 04A31D0E293DE0A01CBEC36B /* Project object */;
+}
